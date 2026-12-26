@@ -1,0 +1,12 @@
+11 3 10
+8 9 10
+0 8 10Gbps 1us 0
+1 8 10Gbps 1us 0
+2 8 10Gbps 1us 0
+3 8 10Gbps 1us 0
+4 9 10Gbps 1us 0
+5 9 10Gbps 1us 0
+6 9 10Gbps 1us 0
+7 9 10Gbps 1us 0
+8 10 40Gbps 1us 0
+9 10 40Gbps 1us 0
