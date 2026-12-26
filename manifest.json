@@ -1,0 +1,362 @@
+[
+  {
+    "run_id": "base__uni_cluster__allreduce__dcqcn",
+    "group": "baseline",
+    "topo": "uni_cluster",
+    "pattern": "allreduce",
+    "cc": "dcqcn",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/uni_cluster.txt",
+      "bw": 10,
+      "buffer_size": 6,
+      "stop_time": "2.40"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__uni_cluster__allreduce__timely",
+    "group": "baseline",
+    "topo": "uni_cluster",
+    "pattern": "allreduce",
+    "cc": "timely",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/uni_cluster.txt",
+      "bw": 10,
+      "buffer_size": 6,
+      "stop_time": "2.40"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__uni_cluster__allreduce__hpcc",
+    "group": "baseline",
+    "topo": "uni_cluster",
+    "pattern": "allreduce",
+    "cc": "hpcc",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/uni_cluster.txt",
+      "bw": 10,
+      "buffer_size": 6,
+      "stop_time": "2.40"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__uni_cluster__many_to_one__dcqcn",
+    "group": "baseline",
+    "topo": "uni_cluster",
+    "pattern": "many_to_one",
+    "cc": "dcqcn",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/uni_cluster.txt",
+      "bw": 10,
+      "buffer_size": 6,
+      "stop_time": "2.40"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__uni_cluster__many_to_one__timely",
+    "group": "baseline",
+    "topo": "uni_cluster",
+    "pattern": "many_to_one",
+    "cc": "timely",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/uni_cluster.txt",
+      "bw": 10,
+      "buffer_size": 6,
+      "stop_time": "2.40"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__uni_cluster__many_to_one__hpcc",
+    "group": "baseline",
+    "topo": "uni_cluster",
+    "pattern": "many_to_one",
+    "cc": "hpcc",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/uni_cluster.txt",
+      "bw": 10,
+      "buffer_size": 6,
+      "stop_time": "2.40"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__uni_cluster__background__dcqcn",
+    "group": "baseline",
+    "topo": "uni_cluster",
+    "pattern": "background",
+    "cc": "dcqcn",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/uni_cluster.txt",
+      "bw": 10,
+      "buffer_size": 6,
+      "stop_time": "2.40"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__uni_cluster__background__timely",
+    "group": "baseline",
+    "topo": "uni_cluster",
+    "pattern": "background",
+    "cc": "timely",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/uni_cluster.txt",
+      "bw": 10,
+      "buffer_size": 6,
+      "stop_time": "2.40"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__uni_cluster__background__hpcc",
+    "group": "baseline",
+    "topo": "uni_cluster",
+    "pattern": "background",
+    "cc": "hpcc",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/uni_cluster.txt",
+      "bw": 10,
+      "buffer_size": 6,
+      "stop_time": "2.40"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__uni_cluster__background_incast__dcqcn",
+    "group": "baseline",
+    "topo": "uni_cluster",
+    "pattern": "background_incast",
+    "cc": "dcqcn",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/uni_cluster.txt",
+      "bw": 10,
+      "buffer_size": 6,
+      "stop_time": "2.40"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__uni_cluster__background_incast__timely",
+    "group": "baseline",
+    "topo": "uni_cluster",
+    "pattern": "background_incast",
+    "cc": "timely",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/uni_cluster.txt",
+      "bw": 10,
+      "buffer_size": 6,
+      "stop_time": "2.40"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__uni_cluster__background_incast__hpcc",
+    "group": "baseline",
+    "topo": "uni_cluster",
+    "pattern": "background_incast",
+    "cc": "hpcc",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/uni_cluster.txt",
+      "bw": 10,
+      "buffer_size": 6,
+      "stop_time": "2.40"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__multi_plane__allreduce__dcqcn",
+    "group": "baseline",
+    "topo": "multi_plane",
+    "pattern": "allreduce",
+    "cc": "dcqcn",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/multi_plane.txt",
+      "bw": 100,
+      "buffer_size": 16,
+      "stop_time": "2.30"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__multi_plane__allreduce__timely",
+    "group": "baseline",
+    "topo": "multi_plane",
+    "pattern": "allreduce",
+    "cc": "timely",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/multi_plane.txt",
+      "bw": 100,
+      "buffer_size": 16,
+      "stop_time": "2.30"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__multi_plane__allreduce__hpcc",
+    "group": "baseline",
+    "topo": "multi_plane",
+    "pattern": "allreduce",
+    "cc": "hpcc",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/multi_plane.txt",
+      "bw": 100,
+      "buffer_size": 16,
+      "stop_time": "2.30"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__multi_plane__many_to_one__dcqcn",
+    "group": "baseline",
+    "topo": "multi_plane",
+    "pattern": "many_to_one",
+    "cc": "dcqcn",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/multi_plane.txt",
+      "bw": 100,
+      "buffer_size": 16,
+      "stop_time": "2.30"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__multi_plane__many_to_one__timely",
+    "group": "baseline",
+    "topo": "multi_plane",
+    "pattern": "many_to_one",
+    "cc": "timely",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/multi_plane.txt",
+      "bw": 100,
+      "buffer_size": 16,
+      "stop_time": "2.30"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__multi_plane__many_to_one__hpcc",
+    "group": "baseline",
+    "topo": "multi_plane",
+    "pattern": "many_to_one",
+    "cc": "hpcc",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/multi_plane.txt",
+      "bw": 100,
+      "buffer_size": 16,
+      "stop_time": "2.30"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__multi_plane__background__dcqcn",
+    "group": "baseline",
+    "topo": "multi_plane",
+    "pattern": "background",
+    "cc": "dcqcn",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/multi_plane.txt",
+      "bw": 100,
+      "buffer_size": 16,
+      "stop_time": "2.30"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__multi_plane__background__timely",
+    "group": "baseline",
+    "topo": "multi_plane",
+    "pattern": "background",
+    "cc": "timely",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/multi_plane.txt",
+      "bw": 100,
+      "buffer_size": 16,
+      "stop_time": "2.30"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__multi_plane__background__hpcc",
+    "group": "baseline",
+    "topo": "multi_plane",
+    "pattern": "background",
+    "cc": "hpcc",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/multi_plane.txt",
+      "bw": 100,
+      "buffer_size": 16,
+      "stop_time": "2.30"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__multi_plane__background_incast__dcqcn",
+    "group": "baseline",
+    "topo": "multi_plane",
+    "pattern": "background_incast",
+    "cc": "dcqcn",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/multi_plane.txt",
+      "bw": 100,
+      "buffer_size": 16,
+      "stop_time": "2.30"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__multi_plane__background_incast__timely",
+    "group": "baseline",
+    "topo": "multi_plane",
+    "pattern": "background_incast",
+    "cc": "timely",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/multi_plane.txt",
+      "bw": 100,
+      "buffer_size": 16,
+      "stop_time": "2.30"
+    },
+    "overrides": {}
+  },
+  {
+    "run_id": "base__multi_plane__background_incast__hpcc",
+    "group": "baseline",
+    "topo": "multi_plane",
+    "pattern": "background_incast",
+    "cc": "hpcc",
+    "label": "default",
+    "topo_info": {
+      "path": "/root/congestion-project/topologies/multi_plane.txt",
+      "bw": 100,
+      "buffer_size": 16,
+      "stop_time": "2.30"
+    },
+    "overrides": {}
+  }
+]
